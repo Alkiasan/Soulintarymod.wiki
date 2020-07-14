@@ -1,5 +1,5 @@
 By Default, ServerSync deletes any mods in your mods folder that are not on the server. Luckily, i've set ServerSync to ignore certain mods if they are installed clientside. These are controlled by the contents of the file located in .minecraft/config/serversync. 
-I updated the file recently to support more clientside mods. If you haven't updated/installed serversync from the link on this wiki's installation page (Basically, if you installed serversync before we had this wiki), please replace the serversync-client.cfg located inside .minecraft/config/serversync with this one:
+I updated the file recently to support more clientside mods. If you haven't updated/installed serversync from the link on this wiki's installation page (Basically, if you installed serversync before we had this wiki), in order to avoid deletion of newer clientside mods we didn't have in 1.14, please replace the serversync-client.cfg located inside .minecraft/config/serversync with this one:
 https://drive.google.com/file/d/1iEfb83nlxEwHv9DgJhOBvQd4BdJxFw2y/view?usp=sharing
 
 Below are a list of mods that can be used alongside serversync by default. The folder containing all the mods is in the link below, feel free to drag any mods you want to use into your mods folder.
