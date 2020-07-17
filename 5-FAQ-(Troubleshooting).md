@@ -12,6 +12,7 @@ Please run serversync, This error means that your mods list doesn't match the se
 
 # I'm lagging intently/haven't set up my RAM yet!
 Please allocate more RAM to minecraft in order to be able to use this. Maximum recommended GB allocated is 8. If you don't know how to do this, Contact Alkia or somebody who does.
+If the lag persists, your pc is bad, upgrade, or change your optifine settings. Again, Alkia can help with this, but don't expect insane results.
 
 # Who's Lucas?
 Don't ask.
