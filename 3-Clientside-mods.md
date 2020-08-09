@@ -8,9 +8,6 @@ https://drive.google.com/file/d/15uEq82OloOt6O0qk5iX_hfYocxB6uH1D/view?usp=shari
 ## Blur
 Adds a blur to the background of menus like the inventory.
 
-## VoxelMap
-Allows you to create waypoints and have a minimap on the top-right of your screen.
-
 ## AmbientSounds
 Adds sounds to biomes/caves to make minecraft less silent.
 
