@@ -25,3 +25,9 @@ _IAmNotLiableForAnyDamageCausedToYourMonitorInTheCaseThatYouActuallyDOHitTheSync
 Once complete, the log should say "Update Complete! Have a nice day! (Also in the image above)
 
 That's it. Now, whenever the server has new mods added/mods removed, simply hit the "Sync" Button to automatically update/remove mods!
+
+# The resource pack
+
+The resource pack can be downloaded from [here](http://www.mediafire.com/file/ytqxaqu3rz9dcw0/Soulintoo.zip/file)
+Just drag this into your resource packs folder and it should be good to go!
+**This link will be updated every time the resource pack receives an update.**
